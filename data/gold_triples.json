@@ -1,0 +1,325 @@
+{
+ "description": "Hand-labelled gold triples: every fact stated (in any phrasing) in data/corpus.",
+ "triples": [
+  [
+   "Amara Okafor",
+   "LEADS",
+   "Payments Team"
+  ],
+  [
+   "Bjorn Lindqvist",
+   "LEADS",
+   "Platform Team"
+  ],
+  [
+   "Lucia Ferraro",
+   "LEADS",
+   "Data Team"
+  ],
+  [
+   "Dalia Haddad",
+   "LEADS",
+   "Identity Team"
+  ],
+  [
+   "Farah Siddiqui",
+   "LEADS",
+   "Logistics Team"
+  ],
+  [
+   "Rhea Castellanos",
+   "REPORTS_TO",
+   "Oskar Mbeki"
+  ],
+  [
+   "Amara Okafor",
+   "REPORTS_TO",
+   "Rhea Castellanos"
+  ],
+  [
+   "Bjorn Lindqvist",
+   "REPORTS_TO",
+   "Rhea Castellanos"
+  ],
+  [
+   "Lucia Ferraro",
+   "REPORTS_TO",
+   "Rhea Castellanos"
+  ],
+  [
+   "Dalia Haddad",
+   "REPORTS_TO",
+   "Rhea Castellanos"
+  ],
+  [
+   "Farah Siddiqui",
+   "REPORTS_TO",
+   "Rhea Castellanos"
+  ],
+  [
+   "Emeka Nwosu",
+   "REPORTS_TO",
+   "Amara Okafor"
+  ],
+  [
+   "Ines Duarte",
+   "REPORTS_TO",
+   "Amara Okafor"
+  ],
+  [
+   "Goran Petrovic",
+   "REPORTS_TO",
+   "Bjorn Lindqvist"
+  ],
+  [
+   "Hana Kobayashi",
+   "REPORTS_TO",
+   "Bjorn Lindqvist"
+  ],
+  [
+   "Kavya Raman",
+   "REPORTS_TO",
+   "Lucia Ferraro"
+  ],
+  [
+   "Jonah Whitfield",
+   "REPORTS_TO",
+   "Dalia Haddad"
+  ],
+  [
+   "Leon Brandt",
+   "REPORTS_TO",
+   "Farah Siddiqui"
+  ],
+  [
+   "Tomas Reyes",
+   "REPORTS_TO",
+   "Farah Siddiqui"
+  ],
+  [
+   "Emeka Nwosu",
+   "MEMBER_OF",
+   "Payments Team"
+  ],
+  [
+   "Ines Duarte",
+   "MEMBER_OF",
+   "Payments Team"
+  ],
+  [
+   "Goran Petrovic",
+   "MEMBER_OF",
+   "Platform Team"
+  ],
+  [
+   "Hana Kobayashi",
+   "MEMBER_OF",
+   "Platform Team"
+  ],
+  [
+   "Kavya Raman",
+   "MEMBER_OF",
+   "Data Team"
+  ],
+  [
+   "Jonah Whitfield",
+   "MEMBER_OF",
+   "Identity Team"
+  ],
+  [
+   "Leon Brandt",
+   "MEMBER_OF",
+   "Logistics Team"
+  ],
+  [
+   "Tomas Reyes",
+   "MEMBER_OF",
+   "Logistics Team"
+  ],
+  [
+   "Payments Team",
+   "OWNS",
+   "Atlas Billing"
+  ],
+  [
+   "Payments Team",
+   "OWNS",
+   "Cobalt Ledger"
+  ],
+  [
+   "Platform Team",
+   "OWNS",
+   "Beacon Gateway"
+  ],
+  [
+   "Platform Team",
+   "OWNS",
+   "Drift Notifications"
+  ],
+  [
+   "Platform Team",
+   "OWNS",
+   "Ember Search"
+  ],
+  [
+   "Identity Team",
+   "OWNS",
+   "Garnet Auth"
+  ],
+  [
+   "Data Team",
+   "OWNS",
+   "Fjord Data Lake"
+  ],
+  [
+   "Data Team",
+   "OWNS",
+   "Iris Analytics"
+  ],
+  [
+   "Logistics Team",
+   "OWNS",
+   "Harbor Scheduler"
+  ],
+  [
+   "Logistics Team",
+   "OWNS",
+   "Juniper Inventory"
+  ],
+  [
+   "Atlas Billing",
+   "DEPENDS_ON",
+   "Vendrix Payments"
+  ],
+  [
+   "Atlas Billing",
+   "DEPENDS_ON",
+   "Cobalt Ledger"
+  ],
+  [
+   "Atlas Billing",
+   "DEPENDS_ON",
+   "Garnet Auth"
+  ],
+  [
+   "Cobalt Ledger",
+   "DEPENDS_ON",
+   "Cloudmere Hosting"
+  ],
+  [
+   "Beacon Gateway",
+   "DEPENDS_ON",
+   "Garnet Auth"
+  ],
+  [
+   "Beacon Gateway",
+   "DEPENDS_ON",
+   "Cloudmere Hosting"
+  ],
+  [
+   "Garnet Auth",
+   "DEPENDS_ON",
+   "Lumafence Identity"
+  ],
+  [
+   "Garnet Auth",
+   "DEPENDS_ON",
+   "Cloudmere Hosting"
+  ],
+  [
+   "Drift Notifications",
+   "DEPENDS_ON",
+   "Postwick Mail"
+  ],
+  [
+   "Drift Notifications",
+   "DEPENDS_ON",
+   "Quarrytel SMS"
+  ],
+  [
+   "Fjord Data Lake",
+   "DEPENDS_ON",
+   "Cloudmere Hosting"
+  ],
+  [
+   "Iris Analytics",
+   "DEPENDS_ON",
+   "Fjord Data Lake"
+  ],
+  [
+   "Harbor Scheduler",
+   "DEPENDS_ON",
+   "Juniper Inventory"
+  ],
+  [
+   "Harbor Scheduler",
+   "DEPENDS_ON",
+   "Drift Notifications"
+  ],
+  [
+   "Harbor Scheduler",
+   "DEPENDS_ON",
+   "Waymark Geodata"
+  ],
+  [
+   "Juniper Inventory",
+   "DEPENDS_ON",
+   "Cobalt Ledger"
+  ],
+  [
+   "Ember Search",
+   "DEPENDS_ON",
+   "Juniper Inventory"
+  ],
+  [
+   "Emeka Nwosu",
+   "WORKS_ON",
+   "Atlas Billing"
+  ],
+  [
+   "Ines Duarte",
+   "WORKS_ON",
+   "Cobalt Ledger"
+  ],
+  [
+   "Goran Petrovic",
+   "WORKS_ON",
+   "Beacon Gateway"
+  ],
+  [
+   "Hana Kobayashi",
+   "WORKS_ON",
+   "Drift Notifications"
+  ],
+  [
+   "Hana Kobayashi",
+   "WORKS_ON",
+   "Ember Search"
+  ],
+  [
+   "Kavya Raman",
+   "WORKS_ON",
+   "Iris Analytics"
+  ],
+  [
+   "Jonah Whitfield",
+   "WORKS_ON",
+   "Garnet Auth"
+  ],
+  [
+   "Leon Brandt",
+   "WORKS_ON",
+   "Harbor Scheduler"
+  ],
+  [
+   "Tomas Reyes",
+   "WORKS_ON",
+   "Juniper Inventory"
+  ],
+  [
+   "Lucia Ferraro",
+   "WORKS_ON",
+   "Fjord Data Lake"
+  ]
+ ]
+}

@@ -1,0 +1,1409 @@
+{
+ "directed": true,
+ "multigraph": true,
+ "graph": {},
+ "nodes": [
+  {
+   "type": "PERSON",
+   "aliases": [
+    "Rhea"
+   ],
+   "mentions": [
+    "doc01_org_chart",
+    "doc15_identity_team",
+    "doc20_team_directory"
+   ],
+   "id": "Rhea Castellanos"
+  },
+  {
+   "type": "PERSON",
+   "aliases": [
+    "Oskar"
+   ],
+   "mentions": [
+    "doc01_org_chart"
+   ],
+   "id": "Oskar Mbeki"
+  },
+  {
+   "type": "PERSON",
+   "aliases": [
+    "Amara"
+   ],
+   "mentions": [
+    "doc01_org_chart",
+    "doc02_payments_team_charter",
+    "doc14_vendor_register",
+    "doc16_onboarding_guide"
+   ],
+   "id": "Amara Okafor"
+  },
+  {
+   "type": "TEAM",
+   "aliases": [
+    "payments squad"
+   ],
+   "mentions": [
+    "doc01_org_chart",
+    "doc02_payments_team_charter",
+    "doc16_onboarding_guide",
+    "doc17_q3_roadmap"
+   ],
+   "id": "Payments Team"
+  },
+  {
+   "type": "PERSON",
+   "aliases": [
+    "Bjorn"
+   ],
+   "mentions": [
+    "doc01_org_chart",
+    "doc05_platform_team_charter",
+    "doc20_team_directory"
+   ],
+   "id": "Bjorn Lindqvist"
+  },
+  {
+   "type": "TEAM",
+   "aliases": [
+    "platform squad"
+   ],
+   "mentions": [
+    "doc01_org_chart",
+    "doc05_platform_team_charter",
+    "doc11_ember_search",
+    "doc20_team_directory"
+   ],
+   "id": "Platform Team"
+  },
+  {
+   "type": "PERSON",
+   "aliases": [
+    "Lucia"
+   ],
+   "mentions": [
+    "doc01_org_chart",
+    "doc09_data_platform"
+   ],
+   "id": "Lucia Ferraro"
+  },
+  {
+   "type": "TEAM",
+   "aliases": [],
+   "mentions": [
+    "doc01_org_chart",
+    "doc09_data_platform",
+    "doc17_q3_roadmap"
+   ],
+   "id": "Data Team"
+  },
+  {
+   "type": "PERSON",
+   "aliases": [
+    "Dalia"
+   ],
+   "mentions": [
+    "doc01_org_chart",
+    "doc07_garnet_auth_overview",
+    "doc15_identity_team",
+    "doc20_team_directory"
+   ],
+   "id": "Dalia Haddad"
+  },
+  {
+   "type": "TEAM",
+   "aliases": [],
+   "mentions": [
+    "doc01_org_chart",
+    "doc07_garnet_auth_overview",
+    "doc15_identity_team"
+   ],
+   "id": "Identity Team"
+  },
+  {
+   "type": "PERSON",
+   "aliases": [
+    "Farah"
+   ],
+   "mentions": [
+    "doc01_org_chart",
+    "doc10_logistics_systems",
+    "doc19_adr014_harbor",
+    "doc20_team_directory"
+   ],
+   "id": "Farah Siddiqui"
+  },
+  {
+   "type": "TEAM",
+   "aliases": [],
+   "mentions": [
+    "doc01_org_chart",
+    "doc10_logistics_systems",
+    "doc20_team_directory"
+   ],
+   "id": "Logistics Team"
+  },
+  {
+   "type": "SYSTEM",
+   "aliases": [
+    "Atlas"
+   ],
+   "mentions": [
+    "doc02_payments_team_charter",
+    "doc03_atlas_billing_design",
+    "doc12_incident_inc311_cloudmere",
+    "doc13_incident_inc327_quarrytel",
+    "doc14_vendor_register",
+    "doc17_q3_roadmap"
+   ],
+   "id": "Atlas Billing"
+  },
+  {
+   "type": "SYSTEM",
+   "aliases": [
+    "Cobalt"
+   ],
+   "mentions": [
+    "doc02_payments_team_charter",
+    "doc03_atlas_billing_design",
+    "doc04_cobalt_ledger_runbook",
+    "doc10_logistics_systems",
+    "doc12_incident_inc311_cloudmere",
+    "doc14_vendor_register"
+   ],
+   "id": "Cobalt Ledger"
+  },
+  {
+   "type": "PERSON",
+   "aliases": [
+    "Emeka"
+   ],
+   "mentions": [
+    "doc02_payments_team_charter",
+    "doc16_onboarding_guide"
+   ],
+   "id": "Emeka Nwosu"
+  },
+  {
+   "type": "PERSON",
+   "aliases": [
+    "Ines"
+   ],
+   "mentions": [
+    "doc02_payments_team_charter",
+    "doc04_cobalt_ledger_runbook",
+    "doc12_incident_inc311_cloudmere",
+    "doc16_onboarding_guide"
+   ],
+   "id": "Ines Duarte"
+  },
+  {
+   "type": "VENDOR",
+   "aliases": [
+    "Vendrix"
+   ],
+   "mentions": [
+    "doc03_atlas_billing_design",
+    "doc14_vendor_register",
+    "doc17_q3_roadmap"
+   ],
+   "id": "Vendrix Payments"
+  },
+  {
+   "type": "SYSTEM",
+   "aliases": [
+    "Garnet"
+   ],
+   "mentions": [
+    "doc03_atlas_billing_design",
+    "doc06_beacon_gateway_architecture",
+    "doc07_garnet_auth_overview",
+    "doc14_vendor_register",
+    "doc15_identity_team",
+    "doc18_security_review"
+   ],
+   "id": "Garnet Auth"
+  },
+  {
+   "type": "VENDOR",
+   "aliases": [
+    "Cloudmere"
+   ],
+   "mentions": [
+    "doc04_cobalt_ledger_runbook",
+    "doc06_beacon_gateway_architecture",
+    "doc07_garnet_auth_overview",
+    "doc09_data_platform",
+    "doc12_incident_inc311_cloudmere",
+    "doc14_vendor_register"
+   ],
+   "id": "Cloudmere Hosting"
+  },
+  {
+   "type": "SYSTEM",
+   "aliases": [
+    "Juniper"
+   ],
+   "mentions": [
+    "doc04_cobalt_ledger_runbook",
+    "doc10_logistics_systems",
+    "doc11_ember_search",
+    "doc19_adr014_harbor"
+   ],
+   "id": "Juniper Inventory"
+  },
+  {
+   "type": "SYSTEM",
+   "aliases": [
+    "Beacon"
+   ],
+   "mentions": [
+    "doc05_platform_team_charter",
+    "doc06_beacon_gateway_architecture",
+    "doc14_vendor_register",
+    "doc18_security_review",
+    "doc20_team_directory"
+   ],
+   "id": "Beacon Gateway"
+  },
+  {
+   "type": "SYSTEM",
+   "aliases": [
+    "Drift"
+   ],
+   "mentions": [
+    "doc05_platform_team_charter",
+    "doc08_drift_notifications",
+    "doc10_logistics_systems",
+    "doc13_incident_inc327_quarrytel",
+    "doc19_adr014_harbor"
+   ],
+   "id": "Drift Notifications"
+  },
+  {
+   "type": "SYSTEM",
+   "aliases": [
+    "Ember"
+   ],
+   "mentions": [
+    "doc05_platform_team_charter",
+    "doc08_drift_notifications",
+    "doc11_ember_search",
+    "doc17_q3_roadmap",
+    "doc19_adr014_harbor"
+   ],
+   "id": "Ember Search"
+  },
+  {
+   "type": "PERSON",
+   "aliases": [
+    "Goran"
+   ],
+   "mentions": [
+    "doc05_platform_team_charter",
+    "doc06_beacon_gateway_architecture",
+    "doc20_team_directory"
+   ],
+   "id": "Goran Petrovic"
+  },
+  {
+   "type": "PERSON",
+   "aliases": [
+    "Hana"
+   ],
+   "mentions": [
+    "doc05_platform_team_charter",
+    "doc08_drift_notifications",
+    "doc13_incident_inc327_quarrytel",
+    "doc20_team_directory"
+   ],
+   "id": "Hana Kobayashi"
+  },
+  {
+   "type": "VENDOR",
+   "aliases": [
+    "Lumafence"
+   ],
+   "mentions": [
+    "doc07_garnet_auth_overview",
+    "doc14_vendor_register",
+    "doc18_security_review"
+   ],
+   "id": "Lumafence Identity"
+  },
+  {
+   "type": "PERSON",
+   "aliases": [
+    "Jonah"
+   ],
+   "mentions": [
+    "doc07_garnet_auth_overview",
+    "doc15_identity_team",
+    "doc18_security_review"
+   ],
+   "id": "Jonah Whitfield"
+  },
+  {
+   "type": "VENDOR",
+   "aliases": [
+    "Postwick"
+   ],
+   "mentions": [
+    "doc08_drift_notifications",
+    "doc14_vendor_register"
+   ],
+   "id": "Postwick Mail"
+  },
+  {
+   "type": "VENDOR",
+   "aliases": [
+    "Quarrytel"
+   ],
+   "mentions": [
+    "doc08_drift_notifications",
+    "doc13_incident_inc327_quarrytel"
+   ],
+   "id": "Quarrytel SMS"
+  },
+  {
+   "type": "SYSTEM",
+   "aliases": [
+    "Fjord"
+   ],
+   "mentions": [
+    "doc09_data_platform",
+    "doc12_incident_inc311_cloudmere",
+    "doc14_vendor_register",
+    "doc17_q3_roadmap"
+   ],
+   "id": "Fjord Data Lake"
+  },
+  {
+   "type": "SYSTEM",
+   "aliases": [
+    "Iris"
+   ],
+   "mentions": [
+    "doc09_data_platform",
+    "doc17_q3_roadmap"
+   ],
+   "id": "Iris Analytics"
+  },
+  {
+   "type": "PERSON",
+   "aliases": [
+    "Kavya"
+   ],
+   "mentions": [
+    "doc09_data_platform"
+   ],
+   "id": "Kavya Raman"
+  },
+  {
+   "type": "SYSTEM",
+   "aliases": [
+    "Harbor"
+   ],
+   "mentions": [
+    "doc10_logistics_systems",
+    "doc19_adr014_harbor"
+   ],
+   "id": "Harbor Scheduler"
+  },
+  {
+   "type": "VENDOR",
+   "aliases": [
+    "Waymark"
+   ],
+   "mentions": [
+    "doc10_logistics_systems",
+    "doc14_vendor_register"
+   ],
+   "id": "Waymark Geodata"
+  },
+  {
+   "type": "PERSON",
+   "aliases": [
+    "Leon"
+   ],
+   "mentions": [
+    "doc10_logistics_systems",
+    "doc19_adr014_harbor"
+   ],
+   "id": "Leon Brandt"
+  },
+  {
+   "type": "PERSON",
+   "aliases": [
+    "Tomas"
+   ],
+   "mentions": [
+    "doc10_logistics_systems",
+    "doc20_team_directory"
+   ],
+   "id": "Tomas Reyes"
+  },
+  {
+   "type": "TEAM",
+   "aliases": [],
+   "mentions": [
+    "doc11_ember_search"
+   ],
+   "id": "Growth Team"
+  }
+ ],
+ "links": [
+  {
+   "relation": "REPORTS_TO",
+   "provenance": [
+    {
+     "doc_id": "doc01_org_chart",
+     "sentence_index": 1,
+     "sentence": "Rhea Castellanos is VP of Engineering and reports to Oskar Mbeki.",
+     "method": "rules"
+    }
+   ],
+   "source": "Rhea Castellanos",
+   "target": "Oskar Mbeki",
+   "key": "REPORTS_TO"
+  },
+  {
+   "relation": "LEADS",
+   "provenance": [
+    {
+     "doc_id": "doc01_org_chart",
+     "sentence_index": 3,
+     "sentence": "Amara Okafor leads the Payments Team and reports to Rhea Castellanos.",
+     "method": "rules"
+    }
+   ],
+   "source": "Amara Okafor",
+   "target": "Payments Team",
+   "key": "LEADS"
+  },
+  {
+   "relation": "REPORTS_TO",
+   "provenance": [
+    {
+     "doc_id": "doc01_org_chart",
+     "sentence_index": 3,
+     "sentence": "Amara Okafor leads the Payments Team and reports to Rhea Castellanos.",
+     "method": "rules"
+    }
+   ],
+   "source": "Amara Okafor",
+   "target": "Rhea Castellanos",
+   "key": "REPORTS_TO"
+  },
+  {
+   "relation": "OWNS",
+   "provenance": [
+    {
+     "doc_id": "doc02_payments_team_charter",
+     "sentence_index": 1,
+     "sentence": "The Payments Team owns Atlas Billing and Cobalt Ledger.",
+     "method": "rules"
+    }
+   ],
+   "source": "Payments Team",
+   "target": "Atlas Billing",
+   "key": "OWNS"
+  },
+  {
+   "relation": "OWNS",
+   "provenance": [
+    {
+     "doc_id": "doc02_payments_team_charter",
+     "sentence_index": 1,
+     "sentence": "The Payments Team owns Atlas Billing and Cobalt Ledger.",
+     "method": "rules"
+    }
+   ],
+   "source": "Payments Team",
+   "target": "Cobalt Ledger",
+   "key": "OWNS"
+  },
+  {
+   "relation": "LEADS",
+   "provenance": [
+    {
+     "doc_id": "doc01_org_chart",
+     "sentence_index": 4,
+     "sentence": "Bjorn Lindqvist heads the Platform Team.",
+     "method": "rules"
+    }
+   ],
+   "source": "Bjorn Lindqvist",
+   "target": "Platform Team",
+   "key": "LEADS"
+  },
+  {
+   "relation": "REPORTS_TO",
+   "provenance": [
+    {
+     "doc_id": "doc01_org_chart",
+     "sentence_index": 5,
+     "sentence": "Bjorn reports to Rhea Castellanos.",
+     "method": "rules"
+    }
+   ],
+   "source": "Bjorn Lindqvist",
+   "target": "Rhea Castellanos",
+   "key": "REPORTS_TO"
+  },
+  {
+   "relation": "OWNS",
+   "provenance": [
+    {
+     "doc_id": "doc05_platform_team_charter",
+     "sentence_index": 1,
+     "sentence": "The Platform Team is responsible for Beacon Gateway, Drift Notifications and Ember Search.",
+     "method": "rules"
+    }
+   ],
+   "source": "Platform Team",
+   "target": "Beacon Gateway",
+   "key": "OWNS"
+  },
+  {
+   "relation": "OWNS",
+   "provenance": [
+    {
+     "doc_id": "doc05_platform_team_charter",
+     "sentence_index": 1,
+     "sentence": "The Platform Team is responsible for Beacon Gateway, Drift Notifications and Ember Search.",
+     "method": "rules"
+    }
+   ],
+   "source": "Platform Team",
+   "target": "Drift Notifications",
+   "key": "OWNS"
+  },
+  {
+   "relation": "OWNS",
+   "provenance": [
+    {
+     "doc_id": "doc05_platform_team_charter",
+     "sentence_index": 1,
+     "sentence": "The Platform Team is responsible for Beacon Gateway, Drift Notifications and Ember Search.",
+     "method": "rules"
+    }
+   ],
+   "source": "Platform Team",
+   "target": "Ember Search",
+   "key": "OWNS"
+  },
+  {
+   "relation": "LEADS",
+   "provenance": [
+    {
+     "doc_id": "doc01_org_chart",
+     "sentence_index": 6,
+     "sentence": "Lucia Ferraro leads the Data Team and reports to Rhea.",
+     "method": "rules"
+    }
+   ],
+   "source": "Lucia Ferraro",
+   "target": "Data Team",
+   "key": "LEADS"
+  },
+  {
+   "relation": "REPORTS_TO",
+   "provenance": [
+    {
+     "doc_id": "doc01_org_chart",
+     "sentence_index": 6,
+     "sentence": "Lucia Ferraro leads the Data Team and reports to Rhea.",
+     "method": "rules"
+    }
+   ],
+   "source": "Lucia Ferraro",
+   "target": "Rhea Castellanos",
+   "key": "REPORTS_TO"
+  },
+  {
+   "relation": "OWNS",
+   "provenance": [
+    {
+     "doc_id": "doc09_data_platform",
+     "sentence_index": 1,
+     "sentence": "The Data Team owns Fjord Data Lake and Iris Analytics.",
+     "method": "rules"
+    }
+   ],
+   "source": "Data Team",
+   "target": "Fjord Data Lake",
+   "key": "OWNS"
+  },
+  {
+   "relation": "OWNS",
+   "provenance": [
+    {
+     "doc_id": "doc09_data_platform",
+     "sentence_index": 1,
+     "sentence": "The Data Team owns Fjord Data Lake and Iris Analytics.",
+     "method": "rules"
+    }
+   ],
+   "source": "Data Team",
+   "target": "Iris Analytics",
+   "key": "OWNS"
+  },
+  {
+   "relation": "LEADS",
+   "provenance": [
+    {
+     "doc_id": "doc01_org_chart",
+     "sentence_index": 7,
+     "sentence": "Dalia Haddad leads the Identity Team.",
+     "method": "rules"
+    },
+    {
+     "doc_id": "doc15_identity_team",
+     "sentence_index": 1,
+     "sentence": "The Identity Team is led by Dalia Haddad.",
+     "method": "rules"
+    }
+   ],
+   "source": "Dalia Haddad",
+   "target": "Identity Team",
+   "key": "LEADS"
+  },
+  {
+   "relation": "REPORTS_TO",
+   "provenance": [
+    {
+     "doc_id": "doc15_identity_team",
+     "sentence_index": 4,
+     "sentence": "Dalia also reports to Rhea Castellanos.",
+     "method": "rules"
+    },
+    {
+     "doc_id": "doc20_team_directory",
+     "sentence_index": 4,
+     "sentence": "Dalia Haddad reports to Rhea Castellanos.",
+     "method": "rules"
+    }
+   ],
+   "source": "Dalia Haddad",
+   "target": "Rhea Castellanos",
+   "key": "REPORTS_TO"
+  },
+  {
+   "relation": "OWNS",
+   "provenance": [
+    {
+     "doc_id": "doc07_garnet_auth_overview",
+     "sentence_index": 1,
+     "sentence": "Garnet Auth is maintained by the Identity Team.",
+     "method": "rules"
+    },
+    {
+     "doc_id": "doc15_identity_team",
+     "sentence_index": 3,
+     "sentence": "The identity team owns Garnet Auth and the partner SSO configuration.",
+     "method": "rules"
+    }
+   ],
+   "source": "Identity Team",
+   "target": "Garnet Auth",
+   "key": "OWNS"
+  },
+  {
+   "relation": "LEADS",
+   "provenance": [
+    {
+     "doc_id": "doc01_org_chart",
+     "sentence_index": 8,
+     "sentence": "Farah Siddiqui leads the Logistics Team and reports to Rhea Castellanos.",
+     "method": "rules"
+    }
+   ],
+   "source": "Farah Siddiqui",
+   "target": "Logistics Team",
+   "key": "LEADS"
+  },
+  {
+   "relation": "REPORTS_TO",
+   "provenance": [
+    {
+     "doc_id": "doc01_org_chart",
+     "sentence_index": 8,
+     "sentence": "Farah Siddiqui leads the Logistics Team and reports to Rhea Castellanos.",
+     "method": "rules"
+    }
+   ],
+   "source": "Farah Siddiqui",
+   "target": "Rhea Castellanos",
+   "key": "REPORTS_TO"
+  },
+  {
+   "relation": "OWNS",
+   "provenance": [
+    {
+     "doc_id": "doc10_logistics_systems",
+     "sentence_index": 1,
+     "sentence": "The Logistics Team owns Harbor Scheduler and Juniper Inventory.",
+     "method": "rules"
+    }
+   ],
+   "source": "Logistics Team",
+   "target": "Harbor Scheduler",
+   "key": "OWNS"
+  },
+  {
+   "relation": "OWNS",
+   "provenance": [
+    {
+     "doc_id": "doc10_logistics_systems",
+     "sentence_index": 1,
+     "sentence": "The Logistics Team owns Harbor Scheduler and Juniper Inventory.",
+     "method": "rules"
+    }
+   ],
+   "source": "Logistics Team",
+   "target": "Juniper Inventory",
+   "key": "OWNS"
+  },
+  {
+   "relation": "DEPENDS_ON",
+   "provenance": [
+    {
+     "doc_id": "doc03_atlas_billing_design",
+     "sentence_index": 2,
+     "sentence": "Atlas Billing depends on Vendrix Payments for card processing.",
+     "method": "rules"
+    }
+   ],
+   "source": "Atlas Billing",
+   "target": "Vendrix Payments",
+   "key": "DEPENDS_ON"
+  },
+  {
+   "relation": "DEPENDS_ON",
+   "provenance": [
+    {
+     "doc_id": "doc03_atlas_billing_design",
+     "sentence_index": 4,
+     "sentence": "Atlas relies on Garnet Auth for user sessions.",
+     "method": "rules"
+    }
+   ],
+   "source": "Atlas Billing",
+   "target": "Garnet Auth",
+   "key": "DEPENDS_ON"
+  },
+  {
+   "relation": "DEPENDS_ON",
+   "provenance": [
+    {
+     "doc_id": "doc12_incident_inc311_cloudmere",
+     "sentence_index": 3,
+     "sentence": "Because Atlas Billing calls Cobalt Ledger, invoicing stopped.",
+     "method": "rules"
+    }
+   ],
+   "source": "Atlas Billing",
+   "target": "Cobalt Ledger",
+   "key": "DEPENDS_ON"
+  },
+  {
+   "relation": "DEPENDS_ON",
+   "provenance": [
+    {
+     "doc_id": "doc04_cobalt_ledger_runbook",
+     "sentence_index": 2,
+     "sentence": "Cobalt Ledger runs on Cloudmere Hosting in two regions.",
+     "method": "rules"
+    },
+    {
+     "doc_id": "doc14_vendor_register",
+     "sentence_index": 2,
+     "sentence": "Cloudmere Hosting: compute and storage, used by Cobalt Ledger, Beacon Gateway, Garnet Auth and Fjord Data Lake.",
+     "method": "rules"
+    }
+   ],
+   "source": "Cobalt Ledger",
+   "target": "Cloudmere Hosting",
+   "key": "DEPENDS_ON"
+  },
+  {
+   "relation": "MEMBER_OF",
+   "provenance": [
+    {
+     "doc_id": "doc02_payments_team_charter",
+     "sentence_index": 2,
+     "sentence": "Emeka Nwosu and Ines Duarte are members of the Payments Team.",
+     "method": "rules"
+    },
+    {
+     "doc_id": "doc16_onboarding_guide",
+     "sentence_index": 4,
+     "sentence": "Ines and Emeka are members of the payments team.",
+     "method": "rules"
+    }
+   ],
+   "source": "Emeka Nwosu",
+   "target": "Payments Team",
+   "key": "MEMBER_OF"
+  },
+  {
+   "relation": "WORKS_ON",
+   "provenance": [
+    {
+     "doc_id": "doc02_payments_team_charter",
+     "sentence_index": 4,
+     "sentence": "Emeka Nwosu works on Atlas Billing, while Ines Duarte works on Cobalt Ledger.",
+     "method": "rules"
+    }
+   ],
+   "source": "Emeka Nwosu",
+   "target": "Atlas Billing",
+   "key": "WORKS_ON"
+  },
+  {
+   "relation": "REPORTS_TO",
+   "provenance": [
+    {
+     "doc_id": "doc16_onboarding_guide",
+     "sentence_index": 3,
+     "sentence": "Emeka reports to Amara as well.",
+     "method": "rules"
+    }
+   ],
+   "source": "Emeka Nwosu",
+   "target": "Amara Okafor",
+   "key": "REPORTS_TO"
+  },
+  {
+   "relation": "MEMBER_OF",
+   "provenance": [
+    {
+     "doc_id": "doc02_payments_team_charter",
+     "sentence_index": 2,
+     "sentence": "Emeka Nwosu and Ines Duarte are members of the Payments Team.",
+     "method": "rules"
+    },
+    {
+     "doc_id": "doc16_onboarding_guide",
+     "sentence_index": 4,
+     "sentence": "Ines and Emeka are members of the payments team.",
+     "method": "rules"
+    }
+   ],
+   "source": "Ines Duarte",
+   "target": "Payments Team",
+   "key": "MEMBER_OF"
+  },
+  {
+   "relation": "WORKS_ON",
+   "provenance": [
+    {
+     "doc_id": "doc02_payments_team_charter",
+     "sentence_index": 4,
+     "sentence": "Emeka Nwosu works on Atlas Billing, while Ines Duarte works on Cobalt Ledger.",
+     "method": "rules"
+    }
+   ],
+   "source": "Ines Duarte",
+   "target": "Cobalt Ledger",
+   "key": "WORKS_ON"
+  },
+  {
+   "relation": "REPORTS_TO",
+   "provenance": [
+    {
+     "doc_id": "doc16_onboarding_guide",
+     "sentence_index": 2,
+     "sentence": "Ines Duarte reports to Amara Okafor.",
+     "method": "rules"
+    }
+   ],
+   "source": "Ines Duarte",
+   "target": "Amara Okafor",
+   "key": "REPORTS_TO"
+  },
+  {
+   "relation": "DEPENDS_ON",
+   "provenance": [
+    {
+     "doc_id": "doc07_garnet_auth_overview",
+     "sentence_index": 2,
+     "sentence": "Garnet Auth relies on Lumafence Identity for multi-factor verification and runs on Cloudmere Hosting.",
+     "method": "rules"
+    },
+    {
+     "doc_id": "doc18_security_review",
+     "sentence_index": 1,
+     "sentence": "Garnet Auth depends on Lumafence Identity; the review found no critical issues.",
+     "method": "rules"
+    }
+   ],
+   "source": "Garnet Auth",
+   "target": "Lumafence Identity",
+   "key": "DEPENDS_ON"
+  },
+  {
+   "relation": "DEPENDS_ON",
+   "provenance": [
+    {
+     "doc_id": "doc07_garnet_auth_overview",
+     "sentence_index": 2,
+     "sentence": "Garnet Auth relies on Lumafence Identity for multi-factor verification and runs on Cloudmere Hosting.",
+     "method": "rules"
+    },
+    {
+     "doc_id": "doc14_vendor_register",
+     "sentence_index": 2,
+     "sentence": "Cloudmere Hosting: compute and storage, used by Cobalt Ledger, Beacon Gateway, Garnet Auth and Fjord Data Lake.",
+     "method": "rules"
+    }
+   ],
+   "source": "Garnet Auth",
+   "target": "Cloudmere Hosting",
+   "key": "DEPENDS_ON"
+  },
+  {
+   "relation": "DEPENDS_ON",
+   "provenance": [
+    {
+     "doc_id": "doc10_logistics_systems",
+     "sentence_index": 3,
+     "sentence": "Juniper Inventory depends on Cobalt Ledger for stock valuation.",
+     "method": "rules"
+    }
+   ],
+   "source": "Juniper Inventory",
+   "target": "Cobalt Ledger",
+   "key": "DEPENDS_ON"
+  },
+  {
+   "relation": "DEPENDS_ON",
+   "provenance": [
+    {
+     "doc_id": "doc06_beacon_gateway_architecture",
+     "sentence_index": 2,
+     "sentence": "Beacon Gateway depends on Garnet Auth for token validation.",
+     "method": "rules"
+    },
+    {
+     "doc_id": "doc18_security_review",
+     "sentence_index": 2,
+     "sentence": "Beacon Gateway relies on Garnet Auth for token validation.",
+     "method": "rules"
+    }
+   ],
+   "source": "Beacon Gateway",
+   "target": "Garnet Auth",
+   "key": "DEPENDS_ON"
+  },
+  {
+   "relation": "DEPENDS_ON",
+   "provenance": [
+    {
+     "doc_id": "doc14_vendor_register",
+     "sentence_index": 2,
+     "sentence": "Cloudmere Hosting: compute and storage, used by Cobalt Ledger, Beacon Gateway, Garnet Auth and Fjord Data Lake.",
+     "method": "rules"
+    }
+   ],
+   "source": "Beacon Gateway",
+   "target": "Cloudmere Hosting",
+   "key": "DEPENDS_ON"
+  },
+  {
+   "relation": "DEPENDS_ON",
+   "provenance": [
+    {
+     "doc_id": "doc08_drift_notifications",
+     "sentence_index": 2,
+     "sentence": "Drift Notifications uses Postwick Mail for email delivery and Quarrytel SMS for text messages.",
+     "method": "rules"
+    }
+   ],
+   "source": "Drift Notifications",
+   "target": "Postwick Mail",
+   "key": "DEPENDS_ON"
+  },
+  {
+   "relation": "DEPENDS_ON",
+   "provenance": [
+    {
+     "doc_id": "doc13_incident_inc327_quarrytel",
+     "sentence_index": 2,
+     "sentence": "Drift Notifications depends on Quarrytel SMS for text alerts, so delivery notices were delayed.",
+     "method": "rules"
+    }
+   ],
+   "source": "Drift Notifications",
+   "target": "Quarrytel SMS",
+   "key": "DEPENDS_ON"
+  },
+  {
+   "relation": "DEPENDS_ON",
+   "provenance": [
+    {
+     "doc_id": "doc11_ember_search",
+     "sentence_index": 2,
+     "sentence": "Ember Search depends on Juniper Inventory for stock levels.",
+     "method": "rules"
+    }
+   ],
+   "source": "Ember Search",
+   "target": "Juniper Inventory",
+   "key": "DEPENDS_ON"
+  },
+  {
+   "relation": "DEPENDS_ON",
+   "provenance": [
+    {
+     "doc_id": "doc17_q3_roadmap",
+     "sentence_index": 2,
+     "sentence": "Ember Search may depend on Iris Analytics in a future release.",
+     "method": "rules"
+    }
+   ],
+   "source": "Ember Search",
+   "target": "Iris Analytics",
+   "key": "DEPENDS_ON"
+  },
+  {
+   "relation": "MEMBER_OF",
+   "provenance": [
+    {
+     "doc_id": "doc05_platform_team_charter",
+     "sentence_index": 2,
+     "sentence": "Goran Petrovic and Hana Kobayashi are members of the Platform Team.",
+     "method": "rules"
+    }
+   ],
+   "source": "Goran Petrovic",
+   "target": "Platform Team",
+   "key": "MEMBER_OF"
+  },
+  {
+   "relation": "REPORTS_TO",
+   "provenance": [
+    {
+     "doc_id": "doc05_platform_team_charter",
+     "sentence_index": 3,
+     "sentence": "Goran Petrovic reports to Bjorn Lindqvist.",
+     "method": "rules"
+    }
+   ],
+   "source": "Goran Petrovic",
+   "target": "Bjorn Lindqvist",
+   "key": "REPORTS_TO"
+  },
+  {
+   "relation": "WORKS_ON",
+   "provenance": [
+    {
+     "doc_id": "doc06_beacon_gateway_architecture",
+     "sentence_index": 4,
+     "sentence": "Goran Petrovic works on Beacon Gateway.",
+     "method": "rules"
+    },
+    {
+     "doc_id": "doc20_team_directory",
+     "sentence_index": 2,
+     "sentence": "Goran Petrovic \u2014 Platform Team \u2014 works on Beacon Gateway.",
+     "method": "rules"
+    }
+   ],
+   "source": "Goran Petrovic",
+   "target": "Beacon Gateway",
+   "key": "WORKS_ON"
+  },
+  {
+   "relation": "MEMBER_OF",
+   "provenance": [
+    {
+     "doc_id": "doc05_platform_team_charter",
+     "sentence_index": 2,
+     "sentence": "Goran Petrovic and Hana Kobayashi are members of the Platform Team.",
+     "method": "rules"
+    }
+   ],
+   "source": "Hana Kobayashi",
+   "target": "Platform Team",
+   "key": "MEMBER_OF"
+  },
+  {
+   "relation": "REPORTS_TO",
+   "provenance": [
+    {
+     "doc_id": "doc05_platform_team_charter",
+     "sentence_index": 4,
+     "sentence": "Hana Kobayashi also reports to Bjorn.",
+     "method": "rules"
+    },
+    {
+     "doc_id": "doc20_team_directory",
+     "sentence_index": 1,
+     "sentence": "Hana Kobayashi \u2014 Platform Team \u2014 reports to Bjorn Lindqvist.",
+     "method": "rules"
+    }
+   ],
+   "source": "Hana Kobayashi",
+   "target": "Bjorn Lindqvist",
+   "key": "REPORTS_TO"
+  },
+  {
+   "relation": "WORKS_ON",
+   "provenance": [
+    {
+     "doc_id": "doc08_drift_notifications",
+     "sentence_index": 3,
+     "sentence": "Hana Kobayashi works on Drift Notifications and Ember Search.",
+     "method": "rules"
+    }
+   ],
+   "source": "Hana Kobayashi",
+   "target": "Drift Notifications",
+   "key": "WORKS_ON"
+  },
+  {
+   "relation": "WORKS_ON",
+   "provenance": [
+    {
+     "doc_id": "doc08_drift_notifications",
+     "sentence_index": 3,
+     "sentence": "Hana Kobayashi works on Drift Notifications and Ember Search.",
+     "method": "rules"
+    }
+   ],
+   "source": "Hana Kobayashi",
+   "target": "Ember Search",
+   "key": "WORKS_ON"
+  },
+  {
+   "relation": "WORKS_ON",
+   "provenance": [
+    {
+     "doc_id": "doc07_garnet_auth_overview",
+     "sentence_index": 3,
+     "sentence": "Jonah Whitfield works on Garnet Auth and reports to Dalia Haddad.",
+     "method": "rules"
+    },
+    {
+     "doc_id": "doc18_security_review",
+     "sentence_index": 3,
+     "sentence": "Jonah Whitfield works on Garnet Auth.",
+     "method": "rules"
+    }
+   ],
+   "source": "Jonah Whitfield",
+   "target": "Garnet Auth",
+   "key": "WORKS_ON"
+  },
+  {
+   "relation": "REPORTS_TO",
+   "provenance": [
+    {
+     "doc_id": "doc07_garnet_auth_overview",
+     "sentence_index": 3,
+     "sentence": "Jonah Whitfield works on Garnet Auth and reports to Dalia Haddad.",
+     "method": "rules"
+    }
+   ],
+   "source": "Jonah Whitfield",
+   "target": "Dalia Haddad",
+   "key": "REPORTS_TO"
+  },
+  {
+   "relation": "DEPENDS_ON",
+   "provenance": [
+    {
+     "doc_id": "doc09_data_platform",
+     "sentence_index": 2,
+     "sentence": "Fjord Data Lake is hosted on Cloudmere Hosting.",
+     "method": "rules"
+    },
+    {
+     "doc_id": "doc14_vendor_register",
+     "sentence_index": 2,
+     "sentence": "Cloudmere Hosting: compute and storage, used by Cobalt Ledger, Beacon Gateway, Garnet Auth and Fjord Data Lake.",
+     "method": "rules"
+    }
+   ],
+   "source": "Fjord Data Lake",
+   "target": "Cloudmere Hosting",
+   "key": "DEPENDS_ON"
+  },
+  {
+   "relation": "DEPENDS_ON",
+   "provenance": [
+    {
+     "doc_id": "doc09_data_platform",
+     "sentence_index": 3,
+     "sentence": "Iris Analytics depends on Fjord Data Lake for all dashboards.",
+     "method": "rules"
+    }
+   ],
+   "source": "Iris Analytics",
+   "target": "Fjord Data Lake",
+   "key": "DEPENDS_ON"
+  },
+  {
+   "relation": "WORKS_ON",
+   "provenance": [
+    {
+     "doc_id": "doc09_data_platform",
+     "sentence_index": 4,
+     "sentence": "Kavya Raman works on Iris Analytics.",
+     "method": "rules"
+    }
+   ],
+   "source": "Kavya Raman",
+   "target": "Iris Analytics",
+   "key": "WORKS_ON"
+  },
+  {
+   "relation": "REPORTS_TO",
+   "provenance": [
+    {
+     "doc_id": "doc09_data_platform",
+     "sentence_index": 6,
+     "sentence": "Kavya Raman reports to Lucia Ferraro.",
+     "method": "rules"
+    }
+   ],
+   "source": "Kavya Raman",
+   "target": "Lucia Ferraro",
+   "key": "REPORTS_TO"
+  },
+  {
+   "relation": "MEMBER_OF",
+   "provenance": [
+    {
+     "doc_id": "doc09_data_platform",
+     "sentence_index": 7,
+     "sentence": "Kavya is a member of the Data Team.",
+     "method": "rules"
+    }
+   ],
+   "source": "Kavya Raman",
+   "target": "Data Team",
+   "key": "MEMBER_OF"
+  },
+  {
+   "relation": "DEPENDS_ON",
+   "provenance": [
+    {
+     "doc_id": "doc10_logistics_systems",
+     "sentence_index": 2,
+     "sentence": "Harbor Scheduler depends on Juniper Inventory, Drift Notifications and Waymark Geodata.",
+     "method": "rules"
+    }
+   ],
+   "source": "Harbor Scheduler",
+   "target": "Juniper Inventory",
+   "key": "DEPENDS_ON"
+  },
+  {
+   "relation": "DEPENDS_ON",
+   "provenance": [
+    {
+     "doc_id": "doc10_logistics_systems",
+     "sentence_index": 2,
+     "sentence": "Harbor Scheduler depends on Juniper Inventory, Drift Notifications and Waymark Geodata.",
+     "method": "rules"
+    }
+   ],
+   "source": "Harbor Scheduler",
+   "target": "Drift Notifications",
+   "key": "DEPENDS_ON"
+  },
+  {
+   "relation": "DEPENDS_ON",
+   "provenance": [
+    {
+     "doc_id": "doc10_logistics_systems",
+     "sentence_index": 2,
+     "sentence": "Harbor Scheduler depends on Juniper Inventory, Drift Notifications and Waymark Geodata.",
+     "method": "rules"
+    }
+   ],
+   "source": "Harbor Scheduler",
+   "target": "Waymark Geodata",
+   "key": "DEPENDS_ON"
+  },
+  {
+   "relation": "WORKS_ON",
+   "provenance": [
+    {
+     "doc_id": "doc10_logistics_systems",
+     "sentence_index": 4,
+     "sentence": "Leon Brandt works on Harbor Scheduler.",
+     "method": "rules"
+    }
+   ],
+   "source": "Leon Brandt",
+   "target": "Harbor Scheduler",
+   "key": "WORKS_ON"
+  },
+  {
+   "relation": "REPORTS_TO",
+   "provenance": [
+    {
+     "doc_id": "doc10_logistics_systems",
+     "sentence_index": 6,
+     "sentence": "Leon Brandt and Tomas Reyes report to Farah Siddiqui.",
+     "method": "rules"
+    }
+   ],
+   "source": "Leon Brandt",
+   "target": "Farah Siddiqui",
+   "key": "REPORTS_TO"
+  },
+  {
+   "relation": "MEMBER_OF",
+   "provenance": [
+    {
+     "doc_id": "doc10_logistics_systems",
+     "sentence_index": 7,
+     "sentence": "Leon and Tomas are members of the Logistics Team.",
+     "method": "rules"
+    }
+   ],
+   "source": "Leon Brandt",
+   "target": "Logistics Team",
+   "key": "MEMBER_OF"
+  },
+  {
+   "relation": "REPORTS_TO",
+   "provenance": [
+    {
+     "doc_id": "doc10_logistics_systems",
+     "sentence_index": 6,
+     "sentence": "Leon Brandt and Tomas Reyes report to Farah Siddiqui.",
+     "method": "rules"
+    },
+    {
+     "doc_id": "doc20_team_directory",
+     "sentence_index": 3,
+     "sentence": "Tomas Reyes \u2014 Logistics Team \u2014 reports to Farah Siddiqui.",
+     "method": "rules"
+    }
+   ],
+   "source": "Tomas Reyes",
+   "target": "Farah Siddiqui",
+   "key": "REPORTS_TO"
+  },
+  {
+   "relation": "MEMBER_OF",
+   "provenance": [
+    {
+     "doc_id": "doc10_logistics_systems",
+     "sentence_index": 7,
+     "sentence": "Leon and Tomas are members of the Logistics Team.",
+     "method": "rules"
+    }
+   ],
+   "source": "Tomas Reyes",
+   "target": "Logistics Team",
+   "key": "MEMBER_OF"
+  }
+ ]
+}

@@ -1,0 +1,253 @@
+{
+ "questions": [
+  {
+   "id": "q01",
+   "question": "Which systems would be affected if Cloudmere Hosting goes down, and who owns them?",
+   "answer": [
+    "Cobalt Ledger",
+    "Beacon Gateway",
+    "Garnet Auth",
+    "Fjord Data Lake",
+    "Atlas Billing",
+    "Juniper Inventory",
+    "Iris Analytics",
+    "Harbor Scheduler",
+    "Ember Search"
+   ],
+   "answer_type": "SYSTEM",
+   "hops": 3
+  },
+  {
+   "id": "q02",
+   "question": "Which systems would be affected if Quarrytel SMS goes down?",
+   "answer": [
+    "Drift Notifications",
+    "Harbor Scheduler"
+   ],
+   "answer_type": "SYSTEM",
+   "hops": 2
+  },
+  {
+   "id": "q03",
+   "question": "Which systems would be affected if Vendrix Payments goes down?",
+   "answer": [
+    "Atlas Billing"
+   ],
+   "answer_type": "SYSTEM",
+   "hops": 1
+  },
+  {
+   "id": "q04",
+   "question": "Which systems would be affected if Cobalt Ledger goes down?",
+   "answer": [
+    "Atlas Billing",
+    "Juniper Inventory",
+    "Harbor Scheduler",
+    "Ember Search"
+   ],
+   "answer_type": "SYSTEM",
+   "hops": 2
+  },
+  {
+   "id": "q05",
+   "question": "Which systems would be affected if Lumafence Identity goes down?",
+   "answer": [
+    "Garnet Auth",
+    "Atlas Billing",
+    "Beacon Gateway"
+   ],
+   "answer_type": "SYSTEM",
+   "hops": 2
+  },
+  {
+   "id": "q06",
+   "question": "Which teams would be impacted if Lumafence Identity goes down?",
+   "answer": [
+    "Identity Team",
+    "Payments Team",
+    "Platform Team"
+   ],
+   "answer_type": "TEAM",
+   "hops": 3
+  },
+  {
+   "id": "q07",
+   "question": "Who owns Garnet Auth?",
+   "answer": [
+    "Identity Team"
+   ],
+   "answer_type": "TEAM",
+   "hops": 1
+  },
+  {
+   "id": "q08",
+   "question": "Who leads the team that owns Iris Analytics?",
+   "answer": [
+    "Lucia Ferraro"
+   ],
+   "answer_type": "PERSON",
+   "hops": 2
+  },
+  {
+   "id": "q09",
+   "question": "Who leads the team that owns Harbor Scheduler?",
+   "answer": [
+    "Farah Siddiqui"
+   ],
+   "answer_type": "PERSON",
+   "hops": 2
+  },
+  {
+   "id": "q10",
+   "question": "Who does Jonah Whitfield's manager report to?",
+   "answer": [
+    "Rhea Castellanos"
+   ],
+   "answer_type": "PERSON",
+   "hops": 2
+  },
+  {
+   "id": "q11",
+   "question": "Who does Kavya Raman's manager report to?",
+   "answer": [
+    "Rhea Castellanos"
+   ],
+   "answer_type": "PERSON",
+   "hops": 2
+  },
+  {
+   "id": "q12",
+   "question": "What does Harbor Scheduler depend on?",
+   "answer": [
+    "Juniper Inventory",
+    "Drift Notifications",
+    "Waymark Geodata",
+    "Cobalt Ledger",
+    "Cloudmere Hosting",
+    "Postwick Mail",
+    "Quarrytel SMS"
+   ],
+   "answer_type": "ANY",
+   "hops": 3
+  },
+  {
+   "id": "q13",
+   "question": "Which vendors does Atlas Billing ultimately depend on?",
+   "answer": [
+    "Vendrix Payments",
+    "Cloudmere Hosting",
+    "Lumafence Identity"
+   ],
+   "answer_type": "VENDOR",
+   "hops": 3
+  },
+  {
+   "id": "q14",
+   "question": "Which vendors does the Platform Team depend on?",
+   "answer": [
+    "Lumafence Identity",
+    "Cloudmere Hosting",
+    "Postwick Mail",
+    "Quarrytel SMS"
+   ],
+   "answer_type": "VENDOR",
+   "hops": 4
+  },
+  {
+   "id": "q15",
+   "question": "Who works on systems owned by the Payments Team?",
+   "answer": [
+    "Emeka Nwosu",
+    "Ines Duarte"
+   ],
+   "answer_type": "PERSON",
+   "hops": 2
+  },
+  {
+   "id": "q16",
+   "question": "Who works on systems owned by the Platform Team?",
+   "answer": [
+    "Goran Petrovic",
+    "Hana Kobayashi"
+   ],
+   "answer_type": "PERSON",
+   "hops": 2
+  },
+  {
+   "id": "q17",
+   "question": "Who works on systems that depend on Juniper Inventory?",
+   "answer": [
+    "Leon Brandt",
+    "Hana Kobayashi"
+   ],
+   "answer_type": "PERSON",
+   "hops": 2
+  },
+  {
+   "id": "q18",
+   "question": "Which team owns the systems that Hana Kobayashi works on?",
+   "answer": [
+    "Platform Team"
+   ],
+   "answer_type": "TEAM",
+   "hops": 2
+  },
+  {
+   "id": "q19",
+   "question": "Who leads the teams that own systems affected if Quarrytel SMS goes down?",
+   "answer": [
+    "Bjorn Lindqvist",
+    "Farah Siddiqui"
+   ],
+   "answer_type": "PERSON",
+   "hops": 4
+  },
+  {
+   "id": "q20",
+   "question": "Who owns Cobalt Ledger?",
+   "answer": [
+    "Payments Team"
+   ],
+   "answer_type": "TEAM",
+   "hops": 1
+  },
+  {
+   "id": "q21",
+   "question": "Who does Tomas Reyes report to?",
+   "answer": [
+    "Farah Siddiqui"
+   ],
+   "answer_type": "PERSON",
+   "hops": 1
+  },
+  {
+   "id": "q22",
+   "question": "Which systems depend directly on Garnet Auth?",
+   "answer": [
+    "Atlas Billing",
+    "Beacon Gateway"
+   ],
+   "answer_type": "SYSTEM",
+   "hops": 1
+  },
+  {
+   "id": "q23",
+   "question": "Which systems would be affected if Fjord Data Lake goes down?",
+   "answer": [
+    "Iris Analytics"
+   ],
+   "answer_type": "SYSTEM",
+   "hops": 1
+  },
+  {
+   "id": "q24",
+   "question": "Who works on systems owned by the Logistics Team?",
+   "answer": [
+    "Leon Brandt",
+    "Tomas Reyes"
+   ],
+   "answer_type": "PERSON",
+   "hops": 2
+  }
+ ]
+}

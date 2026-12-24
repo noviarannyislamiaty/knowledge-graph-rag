@@ -1,0 +1,919 @@
+{
+ "graph_stats": {
+  "nodes": 37,
+  "edges": 62,
+  "node_types": {
+   "PERSON": 15,
+   "SYSTEM": 10,
+   "TEAM": 6,
+   "VENDOR": 6
+  },
+  "relations": {
+   "DEPENDS_ON": 18,
+   "LEADS": 5,
+   "MEMBER_OF": 7,
+   "OWNS": 10,
+   "REPORTS_TO": 14,
+   "WORKS_ON": 8
+  },
+  "provenance_records": 76
+ },
+ "extraction": {
+  "overall": {
+   "precision": 0.9839,
+   "recall": 0.9531,
+   "f1": 0.9683,
+   "tp": 61,
+   "fp": 1,
+   "fn": 3
+  },
+  "per_relation": {
+   "DEPENDS_ON": {
+    "precision": 0.9444,
+    "recall": 1.0,
+    "f1": 0.9714,
+    "tp": 17,
+    "fp": 1,
+    "fn": 0
+   },
+   "LEADS": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 5,
+    "fp": 0,
+    "fn": 0
+   },
+   "MEMBER_OF": {
+    "precision": 1.0,
+    "recall": 0.875,
+    "f1": 0.9333,
+    "tp": 7,
+    "fp": 0,
+    "fn": 1
+   },
+   "OWNS": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 10,
+    "fp": 0,
+    "fn": 0
+   },
+   "REPORTS_TO": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 14,
+    "fp": 0,
+    "fn": 0
+   },
+   "WORKS_ON": {
+    "precision": 1.0,
+    "recall": 0.8,
+    "f1": 0.8889,
+    "tp": 8,
+    "fp": 0,
+    "fn": 2
+   }
+  },
+  "false_positives": [
+   [
+    "Ember Search",
+    "DEPENDS_ON",
+    "Iris Analytics"
+   ]
+  ],
+  "false_negatives": [
+   [
+    "Jonah Whitfield",
+    "MEMBER_OF",
+    "Identity Team"
+   ],
+   [
+    "Lucia Ferraro",
+    "WORKS_ON",
+    "Fjord Data Lake"
+   ],
+   [
+    "Tomas Reyes",
+    "WORKS_ON",
+    "Juniper Inventory"
+   ]
+  ]
+ },
+ "qa": {
+  "overall": {
+   "n": 24,
+   "graph_em": 0.9167,
+   "graph_f1": 0.9722,
+   "baseline_em": 0.25,
+   "baseline_f1": 0.4957
+  },
+  "single_hop": {
+   "n": 6,
+   "graph_em": 0.8333,
+   "graph_f1": 0.9444,
+   "baseline_em": 0.6667,
+   "baseline_f1": 0.8611
+  },
+  "multi_hop": {
+   "n": 18,
+   "graph_em": 0.9444,
+   "graph_f1": 0.9815,
+   "baseline_em": 0.1111,
+   "baseline_f1": 0.3739
+  },
+  "rows": [
+   {
+    "id": "q01",
+    "hops": 3,
+    "question": "Which systems would be affected if Cloudmere Hosting goes down, and who owns them?",
+    "gold": [
+     "Cobalt Ledger",
+     "Beacon Gateway",
+     "Garnet Auth",
+     "Fjord Data Lake",
+     "Atlas Billing",
+     "Juniper Inventory",
+     "Iris Analytics",
+     "Harbor Scheduler",
+     "Ember Search"
+    ],
+    "graph_answer": [
+     "Beacon Gateway",
+     "Cobalt Ledger",
+     "Fjord Data Lake",
+     "Garnet Auth",
+     "Atlas Billing",
+     "Juniper Inventory",
+     "Iris Analytics",
+     "Ember Search",
+     "Harbor Scheduler"
+    ],
+    "graph_template": "impact",
+    "graph_em": 1.0,
+    "graph_f1": 1.0,
+    "graph_citations": 14,
+    "baseline_answer": [
+     "Fjord Data Lake",
+     "Cobalt Ledger"
+    ],
+    "baseline_em": 0.0,
+    "baseline_f1": 0.3636
+   },
+   {
+    "id": "q02",
+    "hops": 2,
+    "question": "Which systems would be affected if Quarrytel SMS goes down?",
+    "gold": [
+     "Drift Notifications",
+     "Harbor Scheduler"
+    ],
+    "graph_answer": [
+     "Drift Notifications",
+     "Harbor Scheduler"
+    ],
+    "graph_template": "impact",
+    "graph_em": 1.0,
+    "graph_f1": 1.0,
+    "graph_citations": 4,
+    "baseline_answer": [
+     "Atlas Billing",
+     "Drift Notifications"
+    ],
+    "baseline_em": 0.0,
+    "baseline_f1": 0.5
+   },
+   {
+    "id": "q03",
+    "hops": 1,
+    "question": "Which systems would be affected if Vendrix Payments goes down?",
+    "gold": [
+     "Atlas Billing"
+    ],
+    "graph_answer": [
+     "Atlas Billing"
+    ],
+    "graph_template": "impact",
+    "graph_em": 1.0,
+    "graph_f1": 1.0,
+    "graph_citations": 2,
+    "baseline_answer": [
+     "Atlas Billing"
+    ],
+    "baseline_em": 1.0,
+    "baseline_f1": 1.0
+   },
+   {
+    "id": "q04",
+    "hops": 2,
+    "question": "Which systems would be affected if Cobalt Ledger goes down?",
+    "gold": [
+     "Atlas Billing",
+     "Juniper Inventory",
+     "Harbor Scheduler",
+     "Ember Search"
+    ],
+    "graph_answer": [
+     "Atlas Billing",
+     "Juniper Inventory",
+     "Ember Search",
+     "Harbor Scheduler"
+    ],
+    "graph_template": "impact",
+    "graph_em": 1.0,
+    "graph_f1": 1.0,
+    "graph_citations": 7,
+    "baseline_answer": [
+     "Atlas Billing"
+    ],
+    "baseline_em": 0.0,
+    "baseline_f1": 0.4
+   },
+   {
+    "id": "q05",
+    "hops": 2,
+    "question": "Which systems would be affected if Lumafence Identity goes down?",
+    "gold": [
+     "Garnet Auth",
+     "Atlas Billing",
+     "Beacon Gateway"
+    ],
+    "graph_answer": [
+     "Garnet Auth",
+     "Atlas Billing",
+     "Beacon Gateway"
+    ],
+    "graph_template": "impact",
+    "graph_em": 1.0,
+    "graph_f1": 1.0,
+    "graph_citations": 6,
+    "baseline_answer": [
+     "Garnet Auth"
+    ],
+    "baseline_em": 0.0,
+    "baseline_f1": 0.5
+   },
+   {
+    "id": "q06",
+    "hops": 3,
+    "question": "Which teams would be impacted if Lumafence Identity goes down?",
+    "gold": [
+     "Identity Team",
+     "Payments Team",
+     "Platform Team"
+    ],
+    "graph_answer": [
+     "Identity Team",
+     "Payments Team",
+     "Platform Team"
+    ],
+    "graph_template": "teams_impacted",
+    "graph_em": 1.0,
+    "graph_f1": 1.0,
+    "graph_citations": 6,
+    "baseline_answer": [
+     "Identity Team"
+    ],
+    "baseline_em": 0.0,
+    "baseline_f1": 0.5
+   },
+   {
+    "id": "q07",
+    "hops": 1,
+    "question": "Who owns Garnet Auth?",
+    "gold": [
+     "Identity Team"
+    ],
+    "graph_answer": [
+     "Identity Team"
+    ],
+    "graph_template": "owner",
+    "graph_em": 1.0,
+    "graph_f1": 1.0,
+    "graph_citations": 1,
+    "baseline_answer": [
+     "Identity Team"
+    ],
+    "baseline_em": 1.0,
+    "baseline_f1": 1.0
+   },
+   {
+    "id": "q08",
+    "hops": 2,
+    "question": "Who leads the team that owns Iris Analytics?",
+    "gold": [
+     "Lucia Ferraro"
+    ],
+    "graph_answer": [
+     "Lucia Ferraro"
+    ],
+    "graph_template": "lead_of_owner",
+    "graph_em": 1.0,
+    "graph_f1": 1.0,
+    "graph_citations": 2,
+    "baseline_answer": [
+     "Kavya Raman"
+    ],
+    "baseline_em": 0.0,
+    "baseline_f1": 0.0
+   },
+   {
+    "id": "q09",
+    "hops": 2,
+    "question": "Who leads the team that owns Harbor Scheduler?",
+    "gold": [
+     "Farah Siddiqui"
+    ],
+    "graph_answer": [
+     "Farah Siddiqui"
+    ],
+    "graph_template": "lead_of_owner",
+    "graph_em": 1.0,
+    "graph_f1": 1.0,
+    "graph_citations": 2,
+    "baseline_answer": [
+     "Leon Brandt"
+    ],
+    "baseline_em": 0.0,
+    "baseline_f1": 0.0
+   },
+   {
+    "id": "q10",
+    "hops": 2,
+    "question": "Who does Jonah Whitfield's manager report to?",
+    "gold": [
+     "Rhea Castellanos"
+    ],
+    "graph_answer": [
+     "Rhea Castellanos"
+    ],
+    "graph_template": "manager_of_manager",
+    "graph_em": 1.0,
+    "graph_f1": 1.0,
+    "graph_citations": 2,
+    "baseline_answer": [
+     "Dalia Haddad",
+     "Amara Okafor"
+    ],
+    "baseline_em": 0.0,
+    "baseline_f1": 0.0
+   },
+   {
+    "id": "q11",
+    "hops": 2,
+    "question": "Who does Kavya Raman's manager report to?",
+    "gold": [
+     "Rhea Castellanos"
+    ],
+    "graph_answer": [
+     "Rhea Castellanos"
+    ],
+    "graph_template": "manager_of_manager",
+    "graph_em": 1.0,
+    "graph_f1": 1.0,
+    "graph_citations": 2,
+    "baseline_answer": [
+     "Lucia Ferraro",
+     "Amara Okafor"
+    ],
+    "baseline_em": 0.0,
+    "baseline_f1": 0.0
+   },
+   {
+    "id": "q12",
+    "hops": 3,
+    "question": "What does Harbor Scheduler depend on?",
+    "gold": [
+     "Juniper Inventory",
+     "Drift Notifications",
+     "Waymark Geodata",
+     "Cobalt Ledger",
+     "Cloudmere Hosting",
+     "Postwick Mail",
+     "Quarrytel SMS"
+    ],
+    "graph_answer": [
+     "Drift Notifications",
+     "Juniper Inventory",
+     "Waymark Geodata",
+     "Postwick Mail",
+     "Quarrytel SMS",
+     "Cobalt Ledger",
+     "Cloudmere Hosting"
+    ],
+    "graph_template": "dependencies",
+    "graph_em": 1.0,
+    "graph_f1": 1.0,
+    "graph_citations": 5,
+    "baseline_answer": [
+     "Leon Brandt",
+     "Logistics Team",
+     "Juniper Inventory",
+     "Drift Notifications",
+     "Waymark Geodata"
+    ],
+    "baseline_em": 0.0,
+    "baseline_f1": 0.5
+   },
+   {
+    "id": "q13",
+    "hops": 3,
+    "question": "Which vendors does Atlas Billing ultimately depend on?",
+    "gold": [
+     "Vendrix Payments",
+     "Cloudmere Hosting",
+     "Lumafence Identity"
+    ],
+    "graph_answer": [
+     "Vendrix Payments",
+     "Cloudmere Hosting",
+     "Lumafence Identity"
+    ],
+    "graph_template": "vendors",
+    "graph_em": 1.0,
+    "graph_f1": 1.0,
+    "graph_citations": 5,
+    "baseline_answer": [
+     "Vendrix Payments"
+    ],
+    "baseline_em": 0.0,
+    "baseline_f1": 0.5
+   },
+   {
+    "id": "q14",
+    "hops": 4,
+    "question": "Which vendors does the Platform Team depend on?",
+    "gold": [
+     "Lumafence Identity",
+     "Cloudmere Hosting",
+     "Postwick Mail",
+     "Quarrytel SMS"
+    ],
+    "graph_answer": [
+     "Cloudmere Hosting",
+     "Lumafence Identity",
+     "Postwick Mail",
+     "Quarrytel SMS"
+    ],
+    "graph_template": "vendors",
+    "graph_em": 1.0,
+    "graph_f1": 1.0,
+    "graph_citations": 11,
+    "baseline_answer": [],
+    "baseline_em": 0.0,
+    "baseline_f1": 0.0
+   },
+   {
+    "id": "q15",
+    "hops": 2,
+    "question": "Who works on systems owned by the Payments Team?",
+    "gold": [
+     "Emeka Nwosu",
+     "Ines Duarte"
+    ],
+    "graph_answer": [
+     "Emeka Nwosu",
+     "Ines Duarte"
+    ],
+    "graph_template": "people_on_owned",
+    "graph_em": 1.0,
+    "graph_f1": 1.0,
+    "graph_citations": 2,
+    "baseline_answer": [
+     "Ines Duarte",
+     "Emeka Nwosu"
+    ],
+    "baseline_em": 1.0,
+    "baseline_f1": 1.0
+   },
+   {
+    "id": "q16",
+    "hops": 2,
+    "question": "Who works on systems owned by the Platform Team?",
+    "gold": [
+     "Goran Petrovic",
+     "Hana Kobayashi"
+    ],
+    "graph_answer": [
+     "Goran Petrovic",
+     "Hana Kobayashi"
+    ],
+    "graph_template": "people_on_owned",
+    "graph_em": 1.0,
+    "graph_f1": 1.0,
+    "graph_citations": 3,
+    "baseline_answer": [
+     "Goran Petrovic",
+     "Bjorn Lindqvist",
+     "Hana Kobayashi"
+    ],
+    "baseline_em": 0.0,
+    "baseline_f1": 0.8
+   },
+   {
+    "id": "q17",
+    "hops": 2,
+    "question": "Who works on systems that depend on Juniper Inventory?",
+    "gold": [
+     "Leon Brandt",
+     "Hana Kobayashi"
+    ],
+    "graph_answer": [
+     "Hana Kobayashi",
+     "Leon Brandt"
+    ],
+    "graph_template": "people_on_dependents",
+    "graph_em": 1.0,
+    "graph_f1": 1.0,
+    "graph_citations": 4,
+    "baseline_answer": [
+     "Tomas Reyes"
+    ],
+    "baseline_em": 0.0,
+    "baseline_f1": 0.0
+   },
+   {
+    "id": "q18",
+    "hops": 2,
+    "question": "Which team owns the systems that Hana Kobayashi works on?",
+    "gold": [
+     "Platform Team"
+    ],
+    "graph_answer": [
+     "Platform Team"
+    ],
+    "graph_template": "owner_of_worked",
+    "graph_em": 1.0,
+    "graph_f1": 1.0,
+    "graph_citations": 2,
+    "baseline_answer": [
+     "Platform Team"
+    ],
+    "baseline_em": 1.0,
+    "baseline_f1": 1.0
+   },
+   {
+    "id": "q19",
+    "hops": 4,
+    "question": "Who leads the teams that own systems affected if Quarrytel SMS goes down?",
+    "gold": [
+     "Bjorn Lindqvist",
+     "Farah Siddiqui"
+    ],
+    "graph_answer": [
+     "Bjorn Lindqvist",
+     "Farah Siddiqui"
+    ],
+    "graph_template": "leads_of_impacted",
+    "graph_em": 1.0,
+    "graph_f1": 1.0,
+    "graph_citations": 6,
+    "baseline_answer": [],
+    "baseline_em": 0.0,
+    "baseline_f1": 0.0
+   },
+   {
+    "id": "q20",
+    "hops": 1,
+    "question": "Who owns Cobalt Ledger?",
+    "gold": [
+     "Payments Team"
+    ],
+    "graph_answer": [
+     "Payments Team"
+    ],
+    "graph_template": "owner",
+    "graph_em": 1.0,
+    "graph_f1": 1.0,
+    "graph_citations": 1,
+    "baseline_answer": [
+     "Payments Team"
+    ],
+    "baseline_em": 1.0,
+    "baseline_f1": 1.0
+   },
+   {
+    "id": "q21",
+    "hops": 1,
+    "question": "Who does Tomas Reyes report to?",
+    "gold": [
+     "Farah Siddiqui"
+    ],
+    "graph_answer": [
+     "Farah Siddiqui"
+    ],
+    "graph_template": "reports_to",
+    "graph_em": 1.0,
+    "graph_f1": 1.0,
+    "graph_citations": 1,
+    "baseline_answer": [
+     "Leon Brandt",
+     "Farah Siddiqui",
+     "Amara Okafor"
+    ],
+    "baseline_em": 0.0,
+    "baseline_f1": 0.5
+   },
+   {
+    "id": "q22",
+    "hops": 1,
+    "question": "Which systems depend directly on Garnet Auth?",
+    "gold": [
+     "Atlas Billing",
+     "Beacon Gateway"
+    ],
+    "graph_answer": [
+     "Atlas Billing",
+     "Beacon Gateway"
+    ],
+    "graph_template": "direct_dependents",
+    "graph_em": 1.0,
+    "graph_f1": 1.0,
+    "graph_citations": 2,
+    "baseline_answer": [
+     "Atlas Billing"
+    ],
+    "baseline_em": 0.0,
+    "baseline_f1": 0.6667
+   },
+   {
+    "id": "q23",
+    "hops": 1,
+    "question": "Which systems would be affected if Fjord Data Lake goes down?",
+    "gold": [
+     "Iris Analytics"
+    ],
+    "graph_answer": [
+     "Iris Analytics",
+     "Ember Search"
+    ],
+    "graph_template": "impact",
+    "graph_em": 0.0,
+    "graph_f1": 0.6667,
+    "graph_citations": 4,
+    "baseline_answer": [
+     "Iris Analytics"
+    ],
+    "baseline_em": 1.0,
+    "baseline_f1": 1.0
+   },
+   {
+    "id": "q24",
+    "hops": 2,
+    "question": "Who works on systems owned by the Logistics Team?",
+    "gold": [
+     "Leon Brandt",
+     "Tomas Reyes"
+    ],
+    "graph_answer": [
+     "Leon Brandt"
+    ],
+    "graph_template": "people_on_owned",
+    "graph_em": 0.0,
+    "graph_f1": 0.6667,
+    "graph_citations": 2,
+    "baseline_answer": [
+     "Leon Brandt",
+     "Tomas Reyes",
+     "Farah Siddiqui",
+     "Rhea Castellanos"
+    ],
+    "baseline_em": 0.0,
+    "baseline_f1": 0.6667
+   }
+  ]
+ },
+ "example_answer": {
+  "question": "Which systems would be affected if Cloudmere Hosting goes down, and who owns them?",
+  "template": "impact",
+  "entity": "Cloudmere Hosting",
+  "answer": [
+   "Beacon Gateway",
+   "Cobalt Ledger",
+   "Fjord Data Lake",
+   "Garnet Auth",
+   "Atlas Billing",
+   "Juniper Inventory",
+   "Iris Analytics",
+   "Ember Search",
+   "Harbor Scheduler"
+  ],
+  "text": "If Cloudmere Hosting goes down, 9 system(s) are affected directly or transitively: Beacon Gateway (owner: Platform Team), Cobalt Ledger (owner: Payments Team), Fjord Data Lake (owner: Data Team), Garnet Auth (owner: Identity Team), Atlas Billing (owner: Payments Team), Juniper Inventory (owner: Logistics Team), Iris Analytics (owner: Data Team), Ember Search (owner: Platform Team), Harbor Scheduler (owner: Logistics Team).",
+  "path": [
+   [
+    "Beacon Gateway",
+    "DEPENDS_ON",
+    "Cloudmere Hosting"
+   ],
+   [
+    "Cobalt Ledger",
+    "DEPENDS_ON",
+    "Cloudmere Hosting"
+   ],
+   [
+    "Fjord Data Lake",
+    "DEPENDS_ON",
+    "Cloudmere Hosting"
+   ],
+   [
+    "Garnet Auth",
+    "DEPENDS_ON",
+    "Cloudmere Hosting"
+   ],
+   [
+    "Atlas Billing",
+    "DEPENDS_ON",
+    "Cobalt Ledger"
+   ],
+   [
+    "Juniper Inventory",
+    "DEPENDS_ON",
+    "Cobalt Ledger"
+   ],
+   [
+    "Iris Analytics",
+    "DEPENDS_ON",
+    "Fjord Data Lake"
+   ],
+   [
+    "Ember Search",
+    "DEPENDS_ON",
+    "Juniper Inventory"
+   ],
+   [
+    "Harbor Scheduler",
+    "DEPENDS_ON",
+    "Juniper Inventory"
+   ],
+   [
+    "Platform Team",
+    "OWNS",
+    "Beacon Gateway"
+   ],
+   [
+    "Payments Team",
+    "OWNS",
+    "Cobalt Ledger"
+   ],
+   [
+    "Data Team",
+    "OWNS",
+    "Fjord Data Lake"
+   ],
+   [
+    "Identity Team",
+    "OWNS",
+    "Garnet Auth"
+   ],
+   [
+    "Payments Team",
+    "OWNS",
+    "Atlas Billing"
+   ],
+   [
+    "Logistics Team",
+    "OWNS",
+    "Juniper Inventory"
+   ],
+   [
+    "Data Team",
+    "OWNS",
+    "Iris Analytics"
+   ],
+   [
+    "Platform Team",
+    "OWNS",
+    "Ember Search"
+   ],
+   [
+    "Logistics Team",
+    "OWNS",
+    "Harbor Scheduler"
+   ]
+  ],
+  "citations": [
+   {
+    "doc_id": "doc14_vendor_register",
+    "sentence_index": 2,
+    "sentence": "Cloudmere Hosting: compute and storage, used by Cobalt Ledger, Beacon Gateway, Garnet Auth and Fjord Data Lake.",
+    "supports": "Beacon Gateway -DEPENDS_ON-> Cloudmere Hosting"
+   },
+   {
+    "doc_id": "doc04_cobalt_ledger_runbook",
+    "sentence_index": 2,
+    "sentence": "Cobalt Ledger runs on Cloudmere Hosting in two regions.",
+    "supports": "Cobalt Ledger -DEPENDS_ON-> Cloudmere Hosting"
+   },
+   {
+    "doc_id": "doc09_data_platform",
+    "sentence_index": 2,
+    "sentence": "Fjord Data Lake is hosted on Cloudmere Hosting.",
+    "supports": "Fjord Data Lake -DEPENDS_ON-> Cloudmere Hosting"
+   },
+   {
+    "doc_id": "doc07_garnet_auth_overview",
+    "sentence_index": 2,
+    "sentence": "Garnet Auth relies on Lumafence Identity for multi-factor verification and runs on Cloudmere Hosting.",
+    "supports": "Garnet Auth -DEPENDS_ON-> Cloudmere Hosting"
+   },
+   {
+    "doc_id": "doc12_incident_inc311_cloudmere",
+    "sentence_index": 3,
+    "sentence": "Because Atlas Billing calls Cobalt Ledger, invoicing stopped.",
+    "supports": "Atlas Billing -DEPENDS_ON-> Cobalt Ledger"
+   },
+   {
+    "doc_id": "doc10_logistics_systems",
+    "sentence_index": 3,
+    "sentence": "Juniper Inventory depends on Cobalt Ledger for stock valuation.",
+    "supports": "Juniper Inventory -DEPENDS_ON-> Cobalt Ledger"
+   },
+   {
+    "doc_id": "doc09_data_platform",
+    "sentence_index": 3,
+    "sentence": "Iris Analytics depends on Fjord Data Lake for all dashboards.",
+    "supports": "Iris Analytics -DEPENDS_ON-> Fjord Data Lake"
+   },
+   {
+    "doc_id": "doc11_ember_search",
+    "sentence_index": 2,
+    "sentence": "Ember Search depends on Juniper Inventory for stock levels.",
+    "supports": "Ember Search -DEPENDS_ON-> Juniper Inventory"
+   },
+   {
+    "doc_id": "doc10_logistics_systems",
+    "sentence_index": 2,
+    "sentence": "Harbor Scheduler depends on Juniper Inventory, Drift Notifications and Waymark Geodata.",
+    "supports": "Harbor Scheduler -DEPENDS_ON-> Juniper Inventory"
+   },
+   {
+    "doc_id": "doc05_platform_team_charter",
+    "sentence_index": 1,
+    "sentence": "The Platform Team is responsible for Beacon Gateway, Drift Notifications and Ember Search.",
+    "supports": "Platform Team -OWNS-> Beacon Gateway"
+   },
+   {
+    "doc_id": "doc02_payments_team_charter",
+    "sentence_index": 1,
+    "sentence": "The Payments Team owns Atlas Billing and Cobalt Ledger.",
+    "supports": "Payments Team -OWNS-> Cobalt Ledger"
+   },
+   {
+    "doc_id": "doc09_data_platform",
+    "sentence_index": 1,
+    "sentence": "The Data Team owns Fjord Data Lake and Iris Analytics.",
+    "supports": "Data Team -OWNS-> Fjord Data Lake"
+   },
+   {
+    "doc_id": "doc07_garnet_auth_overview",
+    "sentence_index": 1,
+    "sentence": "Garnet Auth is maintained by the Identity Team.",
+    "supports": "Identity Team -OWNS-> Garnet Auth"
+   },
+   {
+    "doc_id": "doc10_logistics_systems",
+    "sentence_index": 1,
+    "sentence": "The Logistics Team owns Harbor Scheduler and Juniper Inventory.",
+    "supports": "Logistics Team -OWNS-> Juniper Inventory"
+   }
+  ],
+  "details": {
+   "owners": {
+    "Beacon Gateway": [
+     "Platform Team"
+    ],
+    "Cobalt Ledger": [
+     "Payments Team"
+    ],
+    "Fjord Data Lake": [
+     "Data Team"
+    ],
+    "Garnet Auth": [
+     "Identity Team"
+    ],
+    "Atlas Billing": [
+     "Payments Team"
+    ],
+    "Juniper Inventory": [
+     "Logistics Team"
+    ],
+    "Iris Analytics": [
+     "Data Team"
+    ],
+    "Ember Search": [
+     "Platform Team"
+    ],
+    "Harbor Scheduler": [
+     "Logistics Team"
+    ]
+   }
+  }
+ },
+ "exports": {
+  "cypher": "outputs/graph.cypher",
+  "graphml": "outputs/graph.graphml",
+  "json": "outputs/graph.json"
+ }
+}

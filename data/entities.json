@@ -1,0 +1,256 @@
+{
+  "organisation": "Kestrel Logistics (fictional)",
+  "entities": [
+    {
+      "name": "Oskar Mbeki",
+      "type": "PERSON",
+      "aliases": [
+        "Oskar"
+      ]
+    },
+    {
+      "name": "Rhea Castellanos",
+      "type": "PERSON",
+      "aliases": [
+        "Rhea"
+      ]
+    },
+    {
+      "name": "Amara Okafor",
+      "type": "PERSON",
+      "aliases": [
+        "Amara"
+      ]
+    },
+    {
+      "name": "Bjorn Lindqvist",
+      "type": "PERSON",
+      "aliases": [
+        "Bjorn"
+      ]
+    },
+    {
+      "name": "Lucia Ferraro",
+      "type": "PERSON",
+      "aliases": [
+        "Lucia"
+      ]
+    },
+    {
+      "name": "Dalia Haddad",
+      "type": "PERSON",
+      "aliases": [
+        "Dalia"
+      ]
+    },
+    {
+      "name": "Farah Siddiqui",
+      "type": "PERSON",
+      "aliases": [
+        "Farah"
+      ]
+    },
+    {
+      "name": "Emeka Nwosu",
+      "type": "PERSON",
+      "aliases": [
+        "Emeka"
+      ]
+    },
+    {
+      "name": "Ines Duarte",
+      "type": "PERSON",
+      "aliases": [
+        "Ines"
+      ]
+    },
+    {
+      "name": "Goran Petrovic",
+      "type": "PERSON",
+      "aliases": [
+        "Goran"
+      ]
+    },
+    {
+      "name": "Hana Kobayashi",
+      "type": "PERSON",
+      "aliases": [
+        "Hana"
+      ]
+    },
+    {
+      "name": "Kavya Raman",
+      "type": "PERSON",
+      "aliases": [
+        "Kavya"
+      ]
+    },
+    {
+      "name": "Jonah Whitfield",
+      "type": "PERSON",
+      "aliases": [
+        "Jonah"
+      ]
+    },
+    {
+      "name": "Leon Brandt",
+      "type": "PERSON",
+      "aliases": [
+        "Leon"
+      ]
+    },
+    {
+      "name": "Tomas Reyes",
+      "type": "PERSON",
+      "aliases": [
+        "Tomas"
+      ]
+    },
+    {
+      "name": "Payments Team",
+      "type": "TEAM",
+      "aliases": [
+        "payments squad"
+      ]
+    },
+    {
+      "name": "Platform Team",
+      "type": "TEAM",
+      "aliases": [
+        "platform squad"
+      ]
+    },
+    {
+      "name": "Data Team",
+      "type": "TEAM",
+      "aliases": []
+    },
+    {
+      "name": "Identity Team",
+      "type": "TEAM",
+      "aliases": []
+    },
+    {
+      "name": "Logistics Team",
+      "type": "TEAM",
+      "aliases": []
+    },
+    {
+      "name": "Growth Team",
+      "type": "TEAM",
+      "aliases": []
+    },
+    {
+      "name": "Atlas Billing",
+      "type": "SYSTEM",
+      "aliases": [
+        "Atlas"
+      ]
+    },
+    {
+      "name": "Cobalt Ledger",
+      "type": "SYSTEM",
+      "aliases": [
+        "Cobalt"
+      ]
+    },
+    {
+      "name": "Beacon Gateway",
+      "type": "SYSTEM",
+      "aliases": [
+        "Beacon"
+      ]
+    },
+    {
+      "name": "Garnet Auth",
+      "type": "SYSTEM",
+      "aliases": [
+        "Garnet"
+      ]
+    },
+    {
+      "name": "Drift Notifications",
+      "type": "SYSTEM",
+      "aliases": [
+        "Drift"
+      ]
+    },
+    {
+      "name": "Fjord Data Lake",
+      "type": "SYSTEM",
+      "aliases": [
+        "Fjord"
+      ]
+    },
+    {
+      "name": "Iris Analytics",
+      "type": "SYSTEM",
+      "aliases": [
+        "Iris"
+      ]
+    },
+    {
+      "name": "Harbor Scheduler",
+      "type": "SYSTEM",
+      "aliases": [
+        "Harbor"
+      ]
+    },
+    {
+      "name": "Juniper Inventory",
+      "type": "SYSTEM",
+      "aliases": [
+        "Juniper"
+      ]
+    },
+    {
+      "name": "Ember Search",
+      "type": "SYSTEM",
+      "aliases": [
+        "Ember"
+      ]
+    },
+    {
+      "name": "Vendrix Payments",
+      "type": "VENDOR",
+      "aliases": [
+        "Vendrix"
+      ]
+    },
+    {
+      "name": "Cloudmere Hosting",
+      "type": "VENDOR",
+      "aliases": [
+        "Cloudmere"
+      ]
+    },
+    {
+      "name": "Postwick Mail",
+      "type": "VENDOR",
+      "aliases": [
+        "Postwick"
+      ]
+    },
+    {
+      "name": "Quarrytel SMS",
+      "type": "VENDOR",
+      "aliases": [
+        "Quarrytel"
+      ]
+    },
+    {
+      "name": "Lumafence Identity",
+      "type": "VENDOR",
+      "aliases": [
+        "Lumafence"
+      ]
+    },
+    {
+      "name": "Waymark Geodata",
+      "type": "VENDOR",
+      "aliases": [
+        "Waymark"
+      ]
+    }
+  ]
+}
